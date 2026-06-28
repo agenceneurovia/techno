@@ -1,0 +1,28 @@
+# venvs & python
+.venv/
+**/__pycache__/
+*.pyc
+
+# sorties d'outils / intermédiaires
+_smoketest/
+**/_demucs/
+*_basic_pitch.mid
+graphify-out/
+
+# médias lourds (audio brut/stems) — versionner via git-lfs si vraiment nécessaire
+*.wav
+*.mp3
+*.flac
+*.aif
+*.aiff
+*.m4a
+*.ogg
+*.opus
+
+# garder les dossiers de travail vides
+!**/.gitkeep
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

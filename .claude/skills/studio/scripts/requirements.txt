@@ -1,0 +1,24 @@
+# Studio skill — deps (Python 3.12 via uv ; PAS 3.14, voir SKILL.md)
+# NB: basic-pitch s'installe SÉPARÉMENT en --no-deps (sa dép cœur tensorflow<2.15.1
+#     n'a pas de wheel >=cp312). On fournit donc ses deps runtime ici, backend ONNX.
+
+# --- séparation de stems ---
+torch
+torchaudio
+demucs
+
+# --- transcription (basic-pitch backend ONNX, installé via --no-deps) ---
+onnxruntime
+librosa
+mir_eval
+pretty_midi
+resampy
+scikit-learn
+scipy
+typing-extensions
+
+# --- I/O audio + MIDI ---
+mido
+soundfile
+numpy
+imageio-ffmpeg

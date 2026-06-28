@@ -1,0 +1,17 @@
+# Normalisation des fins de ligne — LF partout (convention Claude OS)
+* text=auto eol=lf
+*.md   text eol=lf
+*.py   text eol=lf
+*.txt  text eol=lf
+*.json text eol=lf
+*.cfg  text eol=lf
+
+# Binaires (jamais de conversion)
+*.wav  binary
+*.mp3  binary
+*.flac binary
+*.aif  binary
+*.aiff binary
+*.mid  binary
+*.onnx binary
+*.th   binary
